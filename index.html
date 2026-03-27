@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEON SNAKE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-wrapper">
+
+  <div class="header">
+    <div class="title">SNAKE<span class="title-accent">.EXE</span></div>
+    <div class="score-panel">
+      <div class="score-card">
+        <div class="score-label">Score</div>
+        <div class="score-value" id="scoreDisplay">0</div>
+      </div>
+      <div class="score-card best">
+        <div class="score-label">Best</div>
+        <div class="score-value" id="bestDisplay">0</div>
+      </div>
+      <div class="level-badge" id="levelBadge">LVL 1</div>
+    </div>
+  </div>
+
+  <div class="canvas-container">
+    <canvas id="gameCanvas" width="480" height="480"></canvas>
+    <div class="overlay" id="overlay">
+      <div class="overlay-title" id="overlayTitle">NEON SNAKE</div>
+      <div class="overlay-subtitle" id="overlaySubtitle">Готов к игре?</div>
+      <div class="final-score" id="finalScore"></div>
+      <button class="btn" id="startBtn">▶ СТАРТ</button>
+    </div>
+  </div>
+
+  <div class="legend">
+    <div class="legend-item"><div class="legend-dot dot-food"></div>Еда +1</div>
+    <div class="legend-item"><div class="legend-dot dot-bonus"></div>Бонус +3 (исчезает!)</div>
+    <div class="legend-item"><div class="legend-dot dot-portal"></div>Порталы (телепорт)</div>
+  </div>
+
+  <div class="controls">
+    <span><span class="key">↑↓←→</span> / <span class="key">WASD</span></span>
+    <span><span class="key">P</span> пауза</span>
+    <span><span class="key">R</span> рестарт</span>
+  </div>
+
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
